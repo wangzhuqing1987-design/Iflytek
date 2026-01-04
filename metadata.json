@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FluentScene - Immersive English Practice",
+  "description": "A high-end English conversation practice application that generates custom scenarios, provides audio playback, and scores your pronunciation using AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
